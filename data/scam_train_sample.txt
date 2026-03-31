@@ -1,0 +1,42 @@
+<|im_start|>user
+SCAM DETECTOR: Analyze this Indian message. Return SCAM percentage, category, and red flags.
+Message: "Your bank account has been debited Rs.50,000. If not you, call immediately 9876543210 to reverse."
+<|im_end|>
+<|im_start|>assistant
+SCAM (92%) - UPI_PAYMENT_FRAUD
+
+RED FLAGS DETECTED:
+- Urgency tactics used
+- Suspicious link URL
+- Requests immediate action
+- Asks to call unknown number
+
+ANALYSIS: Fake payment notification with urgency. Never call unknown numbers for UPI issues.
+<|im_start|>user
+SCAM DETECTOR: Analyze this Indian message. Return SCAM percentage, category, and red flags.
+Message: "CONGRATULATIONS! You have won Rs.50,00,000 in KBC lottery. Claim now: 9876543210."
+<|im_end|>
+<|im_start|>assistant
+SCAM (98%) - LOTTERY_KBC_SCAM
+
+RED FLAGS DETECTED:
+- Unexpected lottery win
+- Request for processing fee
+- Prize too good to be true
+- No recall of participation
+
+ANALYSIS: Classic lottery fraud. You cannot win a lottery you never entered.
+<|im_start|>user
+SCAM DETECTOR: Analyze this Indian message. Return SCAM percentage, category, and red flags.
+Message: "Your Aadhaar KYC has expired. Update within 24 hours or account will be frozen. example.com/aadhaar-kyc"
+<|im_end|>
+<|im_start|>assistant
+SCAM (95%) - FAKE_KYC_REQUEST
+
+RED FLAGS DETECTED:
+- Fake urgency
+- Suspicious link
+- Threat of account freeze
+- Unofficial source
+
+ANALYSIS: Phishing attempt. KYC updates never require immediate payment via unknown links.
